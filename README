@@ -1,0 +1,109 @@
+                                                                                # car-efficency
+                                                                                 calculate  car mileage
+1) Research
+Topic: GRADE SHEET  
+A five-subject grading system, often used in secondary education to calculate an overall average like a Cumulative Grade Point Average (CGPA), typically involves assigning a letter grade or a grade point to a student's performance in five core subjects.
+ 
+●        Five Main Subjects: The system considers the grades from five principal subjects (e.g., Mathematics, Science, two Languages, and a Social Science or an elective).
+ 
+●        Grade Points: Each letter grade (like A, B, C, D) or numerical percentage range corresponds to a Grade Point (GP), often on a scale (e.g., 10-point scale).Electricity
+ 
+●        Calculation: The Grade Points from the five subjects are summed up and then divided by the number of subjects (5) to arrive at the Cumulative Grade Point Average (CGPA).
+CGPA=5Sum of Grade Points in 5 Subjects​
+       1. Identifying Core Competencies
+Skill Mapping: The individual grades in the five subjects clearly highlight a student's strengths and weaknesses in specific academic areas (e.g., a high grade in Science, a low one in Language).
+Targeted Team Formation: When assigning students to a project team, educators can use these subject grades to create balanced groups. For instance, a complex science project needs team members with high grades in Science, Math (for calculations), and possibly a Language (for report writing/presentation).
+Role Assignment: Subject grades can help in initial role assignment within the project team (e.g., the student with the highest Computer Science grade could be assigned the coding component).
+ 
+ 
+2. Promoting Balanced Learning
+ 
+·  Interdisciplinary Focus: Many real-world projects, especially STEM-related ones, require knowledge from multiple fields. Grading five subjects encourages students to maintain a broad base of knowledge, which is essential for tackling complex, integrated projects.
+ 
+·  Overall Effort: The CGPA calculation ensures that poor performance in just one subject doesn't completely derail the student's overall standing, encouraging a focus on consistent effort across the curriculum, which translates to sustained work ethic in long-term projects.
+2) Analysis
+A. Connecting to Project Work:
+It provided a logical breakdown of how this system helps with projects, focusing on three key areas:
+●        Identifying Core Competencies: Using individual subject grades for skill mapping and identifying strengths/weaknesses.
+●        Promoting Balanced Learning: Encouraging interdisciplinary knowledge, which is vital for complex projects.
+●        Measuring Overall Project Readiness: Using the CGPA as an indicator of a necessary academic foundation.
+B. Concise Points on Grading & Projects
+GPA Calculation The CGPA is typically a weighted average, meaning subjects with more credit hours impact the overall score more heavily
+●        .Project Weight Project/practical work often accounts for a significant portion (≈40%) of a subject's final grade, ensuring applied skills are measured, not just theory
+●        .Minimum Eligibility A minimum CGPA (e.g., 7.0/10.0) is a common gatekeeper for advanced opportunities like Capstone Projects and competitive job placements.
+●        System Variation Grading scales vary widely (4.0, 5.0, or 10.0 point scales), but the underlying principle of calculating an average academic consistency remains the same.
+ 
+ 
+3)Ideation
+Car Fuel Efficiency Grading System
+Overview
+The Car Fuel Efficiency Grading System is designed to help users analyze and grade the fuel efficiency of their vehicle over multiple trips. By inputting the distance traveled and fuel consumed for each trip, the system calculates the average fuel efficiency in kilometers per liter (km/liter) and assigns a grade based on predefined efficiency criteria.
+Purpose
+To monitor fuel consumption across several trips.
+
+
+To provide feedback on the vehicle’s fuel efficiency.
+
+
+To encourage better driving habits and vehicle maintenance for improved fuel economy.
+
+
+Input
+Distance traveled (in kilometers) for each trip.
+
+
+Fuel consumed (in liters) for each trip.
+
+
+Number of trips the user wants to input.
+Users enter these values for each trip, allowing the system to gather sufficient data for accurate analysis.
+
+Processing
+For each trip, calculate the trip’s fuel efficiency:
+Efficiency=Fuel consumed (liters)/Distance traveled (km)​
+Sum all distances and fuel consumptions from all trips.
+Calculate the overall average fuel efficiency by dividing the total distance traveled by the total fuel consumed.
+.
+4)Build
+#include<stdio.h>
+int main()
+{
+    float fel,dist,Avg;
+    printf("Enter Distance traveled (km)=");
+     scanf("%f",&dist);
+       printf("Enter Fuel consumed (liters)=");
+          scanf("%f",&fel);
+    Avg = dist / fel;
+    printf("Your Avg is:%f\n",Avg);
+    if (Avg>=20)
+    {
+        printf("Grade=A, Exceptional efficiency; the absolute best in class.");
+    }
+    else if (Avg>=15)
+    {
+      printf("Grade=B, Excellent efficiency; significantly better than average.");
+    }
+    else if (Avg>10)
+    {
+      printf("Grade=C, Good/Above Average efficiency; meets or slightly exceeds the standard.");
+    }
+    else if (Avg<=10)
+    {
+      printf("Grade=D, Average/Slightly Below efficiency; acceptable but not class-leading.");
+    }
+    else if  (Avg<=5)
+    {
+      printf("Grade=D, Poor efficiency; significantly below the class standard.");
+    }
+   
+    return 0;
+}
+
+
+5)Test cases
+
+
+6)IMPLEMENTATION
+https://github.com/Shreyash111024/car-efficency.git
+
+ 
